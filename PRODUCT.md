@@ -54,7 +54,7 @@ An independent studio that delivers what chains promise, more personally: clear 
 
 - Logo screenshot, a team photo (four people in a treatment room with bright blue walls) and a photo of the panoramic imaging unit, all in `inbox/` as phone screenshots, low resolution.
 - No reviews, ratings, testimonials, treatment list, bios or professional photography yet. None of these may be fabricated; mockups label placeholder content as such.
-- Copy is drafted by Claude as proposals; Alice corrects clinical and factual parts.
+- Copy is drafted by the agent as proposals; Alice corrects clinical and factual parts.
 
 ## Product Principles
 

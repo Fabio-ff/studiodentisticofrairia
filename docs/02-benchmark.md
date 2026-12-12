@@ -2,7 +2,7 @@
 
 Status: validated by Fabio on 2026-12-03, with the positioning correction recorded below.
 
-Method: three research subagents opened about 20 sites (Italian independents, international practices, non-dental sectors). Pages were read as extracted text, so structure and copy are verified but visual design is not. Visual references are gathered in phase 4. Blocked or unreachable: Tend (US), One Medical home, Livi UK, dentistaviziale.it.
+Method: three parallel research passes opened about 20 sites (Italian independents, international practices, non-dental sectors). Pages were read as extracted text, so structure and copy are verified but visual design is not. Visual references are gathered in phase 4. Blocked or unreachable: Tend (US), One Medical home, Livi UK, dentistaviziale.it.
 
 ## The competitor that matters
 

@@ -19,7 +19,7 @@ Digital presence today: Instagram, a Google Maps listing, and a few stale direct
 - **Language:** Italian only at launch; every text and label translatable.
 - **Appointment path:** short request form, one-tap WhatsApp and call. The studio confirms by phone. Requests are stored in the CMS. Doctolib is not used and is not linked.
 - **Editors:** Alice and studio staff, non-technical. Simple Italian admin with guard rails.
-- **Content:** Claude drafts all Italian copy as proposals; Alice corrects clinical and factual parts. Photos, Instagram material, treatment list and bios to be supplied; the design must not depend on photos arriving early.
+- **Content:** The agent drafts all Italian copy as proposals; Alice corrects clinical and factual parts. Photos, Instagram material, treatment list and bios to be supplied; the design must not depend on photos arriving early.
 - **Positioning (Fabio, 2026-12-03):** the family is NOT the main brand or the homepage driver. Many patients now lean towards dental companies because of their aggressive marketing, and may assume a family studio is more expensive. The homepage leads with competence, clarity and ease of access; the family history lives inside the profile and studio pages as supporting material.
 - **Team shown:** individual profile pages for Fabrizio and Alice (plus any staff Alice confirms), with some family history there.
 - **Prices:** no prices or tariffs anywhere on the site.
