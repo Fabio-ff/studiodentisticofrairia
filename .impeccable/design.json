@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T12:00:00Z",
+  "title": "Design System: Studio Dentistico Frairia",
+  "extensions": {
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Deep Clinic Teal",
+        "canonical": "#1f6f87",
+        "tonalRamp": [
+          "oklch(18% 0.035 222)",
+          "oklch(28% 0.055 222)",
+          "oklch(38% 0.07 222)",
+          "oklch(50% 0.085 222)",
+          "oklch(62% 0.085 222)",
+          "oklch(75% 0.065 222)",
+          "oklch(87% 0.035 222)",
+          "oklch(95% 0.015 222)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Deep Clinic Teal, pressed",
+        "canonical": "#185a6e",
+        "tonalRamp": [
+          "oklch(16% 0.03 222)",
+          "oklch(25% 0.05 222)",
+          "oklch(34% 0.065 222)",
+          "oklch(43% 0.075 222)",
+          "oklch(56% 0.08 222)",
+          "oklch(70% 0.065 222)",
+          "oklch(84% 0.04 222)",
+          "oklch(95% 0.015 222)"
+        ]
+      },
+      "teal": {
+        "role": "secondary",
+        "displayName": "Logo Teal",
+        "canonical": "#4f9bb3",
+        "tonalRamp": [
+          "oklch(20% 0.035 220)",
+          "oklch(32% 0.055 220)",
+          "oklch(44% 0.075 220)",
+          "oklch(55% 0.085 220)",
+          "oklch(65% 0.085 220)",
+          "oklch(76% 0.065 220)",
+          "oklch(87% 0.04 220)",
+          "oklch(95% 0.015 220)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#16323c",
+        "tonalRamp": [
+          "oklch(15% 0.025 220)",
+          "oklch(22% 0.035 220)",
+          "oklch(30% 0.04 220)",
+          "oklch(42% 0.04 220)",
+          "oklch(56% 0.035 220)",
+          "oklch(70% 0.028 220)",
+          "oklch(84% 0.018 220)",
+          "oklch(95% 0.008 220)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Slate",
+        "canonical": "#44606a",
+        "tonalRamp": [
+          "oklch(17% 0.02 220)",
+          "oklch(27% 0.028 220)",
+          "oklch(37% 0.033 220)",
+          "oklch(47% 0.035 220)",
+          "oklch(59% 0.032 220)",
+          "oklch(72% 0.026 220)",
+          "oklch(85% 0.016 220)",
+          "oklch(95% 0.008 220)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.01 215)",
+          "oklch(30% 0.01 215)",
+          "oklch(45% 0.01 215)",
+          "oklch(60% 0.01 215)",
+          "oklch(75% 0.008 215)",
+          "oklch(87% 0.006 215)",
+          "oklch(95% 0.004 215)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Pale Teal Tint",
+        "canonical": "#eef5f7",
+        "tonalRamp": [
+          "oklch(16% 0.02 215)",
+          "oklch(30% 0.03 215)",
+          "oklch(45% 0.035 215)",
+          "oklch(60% 0.035 215)",
+          "oklch(75% 0.028 215)",
+          "oklch(87% 0.02 215)",
+          "oklch(93% 0.013 215)",
+          "oklch(96.5% 0.008 215)"
+        ]
+      },
+      "tint-strong": {
+        "role": "neutral",
+        "displayName": "Stronger Tint",
+        "canonical": "#dfecef",
+        "tonalRamp": [
+          "oklch(16% 0.022 215)",
+          "oklch(30% 0.032 215)",
+          "oklch(45% 0.038 215)",
+          "oklch(60% 0.038 215)",
+          "oklch(74% 0.03 215)",
+          "oklch(85% 0.022 215)",
+          "oklch(93% 0.014 215)",
+          "oklch(96% 0.009 215)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#cfe0e5",
+        "tonalRamp": [
+          "oklch(16% 0.024 218)",
+          "oklch(30% 0.034 218)",
+          "oklch(45% 0.04 218)",
+          "oklch(60% 0.04 218)",
+          "oklch(74% 0.032 218)",
+          "oklch(84% 0.025 218)",
+          "oklch(89% 0.02 218)",
+          "oklch(95% 0.01 218)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "canonical": "#6b8a94",
+        "tonalRamp": [
+          "oklch(17% 0.02 218)",
+          "oklch(28% 0.028 218)",
+          "oklch(40% 0.033 218)",
+          "oklch(51% 0.035 218)",
+          "oklch(61% 0.035 218)",
+          "oklch(73% 0.028 218)",
+          "oklch(85% 0.018 218)",
+          "oklch(95% 0.008 218)"
+        ]
+      },
+      "error": {
+        "role": "tertiary",
+        "displayName": "Error Red",
+        "canonical": "#a3261c",
+        "tonalRamp": [
+          "oklch(18% 0.06 28)",
+          "oklch(30% 0.11 28)",
+          "oklch(40% 0.15 28)",
+          "oklch(46% 0.16 28)",
+          "oklch(60% 0.15 28)",
+          "oklch(74% 0.1 28)",
+          "oklch(87% 0.05 28)",
+          "oklch(95% 0.02 28)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page headline, once per page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Item titles inside a section: assurance panels, steps, treatment groups, people's names."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The single supporting line under the display heading, in Soft Slate, max 34em."
+      },
+      "body-large": {
+        "displayName": "Body large",
+        "purpose": "Section introductions and list rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels, legends, small card footers."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button text; 17px on large buttons."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Hints, error messages, legal and side notes."
+      }
+    },
+    "shadows": [
+      {
+        "name": "soft-lift",
+        "value": "0 10px 30px -12px rgb(22 50 60 / .28)",
+        "purpose": "Under framed photographs at rest; under clickable rows and person cards on hover."
+      },
+      {
+        "name": "dialog",
+        "value": "0 30px 80px -20px rgb(22 50 60 / .5)",
+        "purpose": "The request form dialog, over a rgb(22 50 60 / .55) backdrop with 3px blur."
+      },
+      {
+        "name": "menu-drop",
+        "value": "0 24px 30px -24px rgb(22 50 60 / .35)",
+        "purpose": "Under the open mobile menu panel."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgb(31 111 135 / .28)",
+        "purpose": "Focused form fields."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The one easing curve, for state changes and the hero entrance."
+      },
+      {
+        "name": "duration-state",
+        "value": "0.2s",
+        "purpose": "Hover and focus colour, border and shadow changes."
+      },
+      {
+        "name": "duration-nudge",
+        "value": "0.25s",
+        "purpose": "Arrow slides on text links and need rows; treatment row indent."
+      },
+      {
+        "name": "duration-layer",
+        "value": "0.35s",
+        "purpose": "Request dialog and mobile action bar appearing."
+      },
+      {
+        "name": "hero-rise",
+        "value": "0.8s, translateY(14px) and opacity 0 to rest, 0.06s stagger",
+        "purpose": "Hero copy entrance; the only entrance on the page."
+      },
+      {
+        "name": "hero-unveil",
+        "value": "1.1s, clip-path inset top to bottom with scale 1.04 to 1",
+        "purpose": "Hero photograph entrance."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "entrances removed, transitions .01ms",
+        "purpose": "Applied under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "1040px"
+      },
+      {
+        "name": "single-column",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The appointment request and form submits. One per group of actions.",
+      "html": "<button class=\"ds-btn ds-btn-primary\" type=\"button\">Richiedi un appuntamento</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: .55em; font: 700 1rem/1.2 Manrope, system-ui, sans-serif; text-decoration: none; cursor: pointer; padding: .85em 1.35em; border-radius: 12px; border: 2px solid transparent; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1), border-color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 3px solid var(--action, #1f6f87); outline-offset: 3px; } .ds-btn-primary { background: var(--action, #1f6f87); color: #fff; } .ds-btn-primary:hover { background: var(--action-hover, #185a6e); }"
+    },
+    {
+      "name": "Soft Button",
+      "kind": "button",
+      "refersTo": "button-soft",
+      "description": "The secondary action beside a primary, such as WhatsApp.",
+      "html": "<a class=\"ds-btn-soft\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4.5 19.5l1.2-4.1a7.5 7.5 0 1 1 3 2.9z\"/><path d=\"M9.3 9.3c0 3 2.4 5.4 5.4 5.4\"/></svg>Scrivici su WhatsApp</a>",
+      "css": ".ds-btn-soft { display: inline-flex; align-items: center; justify-content: center; gap: .55em; font: 700 1.0625rem/1.2 Manrope, system-ui, sans-serif; text-decoration: none; cursor: pointer; padding: 1em 1.5em; border-radius: 12px; border: 2px solid transparent; background: var(--tint, #eef5f7); color: var(--ink, #16323c); transition: background-color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn-soft svg { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; } .ds-btn-soft:hover { background: var(--tint-strong, #dfecef); } .ds-btn-soft:active { transform: translateY(1px); } .ds-btn-soft:focus-visible { outline: 3px solid var(--action, #1f6f87); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Tertiary actions such as directions.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Indicazioni stradali</a>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; font: 700 1rem/1.2 Manrope, system-ui, sans-serif; text-decoration: none; cursor: pointer; padding: .85em 1.35em; border-radius: 12px; border: 2px solid var(--action, #1f6f87); color: var(--action, #1f6f87); background: transparent; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn-outline:hover { background: var(--action, #1f6f87); color: #fff; } .ds-btn-outline:active { transform: translateY(1px); } .ds-btn-outline:focus-visible { outline: 3px solid var(--action, #1f6f87); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link With Arrow",
+      "kind": "custom",
+      "description": "The 'see everything' link that closes a section.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Tutto sulla prima visita<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: .4em; font: 700 1.0625rem/1.6 Manrope, system-ui, sans-serif; color: var(--action, #1f6f87); text-decoration: none; } .ds-text-link svg { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s cubic-bezier(.16,1,.3,1); } .ds-text-link:hover { color: var(--action-hover, #185a6e); } .ds-text-link:hover svg { transform: translateX(4px); } .ds-text-link:focus-visible { outline: 3px solid var(--action, #1f6f87); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label above, field with a Field Stroke border, optional hint below.",
+      "html": "<p class=\"ds-field\"><label for=\"ds-tel\">Telefono</label><input id=\"ds-tel\" type=\"tel\" placeholder=\"Es. 011 000 0000\"><span class=\"ds-hint\">Ti richiamiamo noi per fissare giorno e ora.</span></p>",
+      "css": ".ds-field { margin: 0; font-family: Manrope, system-ui, sans-serif; max-width: 22rem; } .ds-field label { font-weight: 700; font-size: .9375rem; color: var(--ink, #16323c); } .ds-field input { display: block; width: 100%; font: 500 1rem/1.4 Manrope, system-ui, sans-serif; color: var(--ink, #16323c); background: #fff; border: 1.5px solid var(--field-border, #6b8a94); border-radius: 12px; padding: 13px 14px; margin-top: 6px; transition: border-color .15s, box-shadow .15s; } .ds-field input::placeholder { color: #5b7781; opacity: 1; } .ds-field input:hover { border-color: var(--action, #1f6f87); } .ds-field input:focus-visible { outline: none; border-color: var(--action, #1f6f87); box-shadow: 0 0 0 3px rgb(31 111 135 / .28); } .ds-field input[aria-invalid=\"true\"] { border-color: var(--error, #a3261c); } .ds-hint { display: block; color: var(--ink-soft, #44606a); font-size: .875rem; margin-top: 4px; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "description": "Five ink links with a Logo Teal underline on hover; collapses to a Menu button below 1040px.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Menu principale\"><a href=\"#\">Prima visita</a><a href=\"#\">Trattamenti</a><a href=\"#\">Bambini</a><a href=\"#\">Lo studio</a><a href=\"#\">Contatti</a></nav>",
+      "css": ".ds-nav { display: flex; gap: clamp(16px, 2.2vw, 30px); font-family: Manrope, system-ui, sans-serif; } .ds-nav a { color: var(--ink, #16323c); font-weight: 600; font-size: 1rem; text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; } .ds-nav a:hover { border-color: var(--teal, #4f9bb3); } .ds-nav a:focus-visible { outline: 3px solid var(--action, #1f6f87); outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Tinted Panel",
+      "kind": "card",
+      "refersTo": "panel-tint",
+      "description": "A flat tint panel with a Title and one or two lines; used in rows of three.",
+      "html": "<div class=\"ds-panel\"><h3>Prima visita senza sorprese</h3><p>Sai cosa succede, passo per passo, prima di venire.</p></div>",
+      "css": ".ds-panel { background: var(--tint, #eef5f7); border-radius: 18px; padding: clamp(22px, 2.4vw, 30px); font: 400 1.0625rem/1.6 Manrope, system-ui, sans-serif; color: var(--ink, #16323c); max-width: 24rem; } .ds-panel h3 { margin: 0; font-size: 1.4375rem; font-weight: 800; letter-spacing: -.015em; line-height: 1.2; } .ds-panel p { margin: 8px 0 0; color: var(--ink-soft, #44606a); }"
+    },
+    {
+      "name": "Need Row",
+      "kind": "custom",
+      "refersTo": "need-row",
+      "description": "Whole-row link in the patient's own words, stacked on the action-coloured band.",
+      "html": "<div class=\"ds-need-field\"><a class=\"ds-need\" href=\"#\">Ho paura del dentista <span>Cosa facciamo per metterti a tuo agio</span></a><a class=\"ds-need\" href=\"#\">Mi manca un dente <span>Denti mancanti</span></a></div>",
+      "css": ".ds-need-field { background: var(--action, #1f6f87); padding: 24px; display: grid; gap: 10px; border-radius: 4px; } .ds-need { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 16px; background: #fff; color: var(--ink, #16323c); text-decoration: none; font: 700 1.125rem/1.3 Manrope, system-ui, sans-serif; padding: 18px 22px; border-radius: 14px; border: 1px solid transparent; transition: border-color .2s cubic-bezier(.16,1,.3,1), box-shadow .2s cubic-bezier(.16,1,.3,1); } .ds-need span { grid-column: 1; font-weight: 500; font-size: .9375rem; color: var(--ink-soft, #44606a); margin-top: 2px; } .ds-need::after { content: \"\"; grid-column: 2; grid-row: 1 / span 2; width: 36px; height: 36px; border-radius: 50%; background: var(--tint, #eef5f7) center / 18px no-repeat url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f6f87' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E\"); transition: transform .25s cubic-bezier(.16,1,.3,1); } .ds-need:hover { border-color: #fff; box-shadow: 0 10px 30px -12px rgb(22 50 60 / .28); } .ds-need:hover::after { transform: translateX(3px); } .ds-need:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }"
+    },
+    {
+      "name": "Numbered Step",
+      "kind": "custom",
+      "refersTo": "step-number",
+      "description": "One step of a real sequence: teal numbered disc, Title, one paragraph, under a hairline rule.",
+      "html": "<ol class=\"ds-steps\"><li><h3>Ci racconti</h3><p>Ti ascoltiamo: cosa ti ha portato qui, come stai, cosa ti preoccupa.</p></li><li><h3>Guardiamo insieme</h3><p>Visita e, se serve, una radiografia digitale fatta in studio.</p></li></ol>",
+      "css": ".ds-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(20px, 3vw, 40px); counter-reset: ds-step; font: 400 1.0625rem/1.6 Manrope, system-ui, sans-serif; color: var(--ink, #16323c); } .ds-steps li { counter-increment: ds-step; border-top: 2px solid var(--line, #cfe0e5); padding-top: 22px; } .ds-steps li::before { content: counter(ds-step); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--action, #1f6f87); color: #fff; font-weight: 800; margin-bottom: 16px; font-variant-numeric: tabular-nums; } .ds-steps h3 { margin: 0; font-size: 1.4375rem; font-weight: 800; letter-spacing: -.015em; line-height: 1.2; } .ds-steps p { margin: 8px 0 0; color: var(--ink-soft, #44606a); }"
+    },
+    {
+      "name": "Ink Box",
+      "kind": "card",
+      "refersTo": "ink-box",
+      "description": "Slate Ink block for an informative campaign, with Logo Teal check discs and the inverted primary button.",
+      "html": "<div class=\"ds-ink\"><h3>È il momento di un controllo se…</h3><ul><li>non vai dal dentista da più di un anno</li><li>le gengive sanguinano quando lavi i denti</li></ul><a class=\"ds-ink-btn\" href=\"#\">Leggi cosa prevede</a></div>",
+      "css": ".ds-ink { background: var(--ink, #16323c); color: #fff; border-radius: 24px; padding: clamp(28px, 4.5vw, 56px); font: 400 1.0625rem/1.6 Manrope, system-ui, sans-serif; max-width: 34rem; } .ds-ink h3 { margin: 0; font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.12; } .ds-ink ul { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; font-size: 1.125rem; } .ds-ink li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: start; } .ds-ink li::before { content: \"\"; width: 26px; height: 26px; margin-top: 1px; border-radius: 50%; background: var(--teal, #4f9bb3) center / 14px no-repeat url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316323c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E\"); } .ds-ink-btn { display: inline-flex; margin-top: 28px; font: 700 1rem/1.2 Manrope, system-ui, sans-serif; text-decoration: none; padding: .85em 1.35em; border-radius: 12px; border: 2px solid transparent; background: #fff; color: var(--ink, #16323c); transition: background-color .2s cubic-bezier(.16,1,.3,1); } .ds-ink-btn:hover { background: var(--tint-strong, #dfecef); } .ds-ink-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Category Standard, Played Straight",
+    "overview": "This is the dental site a patient expects to find: white ground, calm teal, real photographs of the team, a familiar layout. Nothing about it is unusual, and that is the decision. The quality bar is Small Door Vet, Paste Dental and Team Løvetand: the convention executed with care, large readable type, generous space and one obvious next step always in reach. It refuses quirk, not convention.\n\nThe system is quiet so that the content can be specific. Colour comes from three places only: deep teal on anything you can press, pale teal tint on panels and bands, and the blue of the real treatment room in photographs. Headings are heavy and plain. Shapes are soft. Motion happens once, on the hero, and then the page holds still.\n\nIt does not look like a dental chain or a discount clinic: no stock smiles, no offer banners, no lists of jargon.",
+    "keyCharacteristics": [
+      "White ground with pale teal tint panels; deep teal reserved for actions.",
+      "One typeface, Manrope, with heavy (800) headings and regular body.",
+      "Rounded photo frames and soft panels; flat at rest.",
+      "The appointment request is reachable from every screen: header button, in-page buttons, mobile action bar, all opening the same form in place.",
+      "Real photographs only; missing content is labelled as missing, never invented.",
+      "Built for phones and for older or anxious patients: large tap targets (44px and up), 17px body text, plain language."
+    ],
+    "rules": [
+      {
+        "name": "The Pressable Teal Rule",
+        "body": "Deep Clinic Teal means \"you can act here\". It fills buttons, colours links and numbers steps; it is not used for decoration. Decoration uses Logo Teal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Photographs Bring The Colour Rule",
+        "body": "The interface stays white, tint and slate. Saturated colour arrives through real photographs of the studio's blue rooms, not through added hues.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Steps Rule",
+        "body": "Between body text and a section heading there is exactly one intermediate size, Title (23px). Item titles do not invent sizes of their own.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Headings, buttons and labels are written in sentence case with normal tracking. No uppercase labels, no letter-spaced small caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The Panels Stay Flat Rule",
+        "body": "Tinted panels and cards carry no shadow at rest. Shadow belongs to photographs, to hover on something clickable, and to layers that float above the page (dialog, open menu).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Deep Clinic Teal for things that can be pressed, and use Logo Teal for decoration.",
+      "Do give every screen a route to the appointment request: the header button on desktop, the bottom action bar on phones.",
+      "Do use Title (23px, 800) for every item title inside a section, and nothing in between it and the section heading.",
+      "Do frame photographs with 24px corners, a fixed crop ratio and the soft lift shadow; use real photographs of the studio and its people.",
+      "Do make the whole row or card the link when it leads somewhere, with a visible hover (border, lift or tint).",
+      "Do keep tap targets at 44px or more and body text at 17px.",
+      "Do write headings, buttons and labels in sentence case, in plain Italian.",
+      "Do honour reduced motion and keep entrances to the hero."
+    ],
+    "donts": [
+      "Don't use Logo Teal for text or as a control fill; it does not have the contrast.",
+      "Don't put shadows on resting panels or cards; shadow is for photographs, hover and floating layers.",
+      "Don't add hues outside the teal and slate family; Error Red is for form errors only.",
+      "Don't use stock smile photography, offer or discount banners, or bare lists of technical terms. That is the dental-chain look this system exists to avoid.",
+      "Don't show prices, discounts or promotional claims in any component; campaigns are informative.",
+      "Don't number things that are not a sequence.",
+      "Don't carry the mockup's draft devices into the site: the dark draft banner, the logo switch, the yellow \"Bozza\" notes and the dashed placeholder boxes exist only to mark unconfirmed content.",
+      "Don't treat either logo route as decided until the studio chooses."
+    ]
+  }
+}

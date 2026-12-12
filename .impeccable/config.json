@@ -1,0 +1,18 @@
+{
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "mockups/home/index.html"
+        ],
+        "createdAt": "2026-12-03T12:04:11.854Z",
+        "reason": "agent: tinted bands have 64-120px block padding via clamp() custom property and a side gutter; verified in desktop and mobile captures; detector does not resolve the variable"
+      }
+    ]
+  }
+}
