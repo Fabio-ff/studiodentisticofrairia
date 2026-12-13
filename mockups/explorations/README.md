@@ -10,6 +10,10 @@
 
 ## Change log
 
+### 2026-12-13 · Review guide
+
+Ordered the review index from A to E. Separate navigation and visual review prompts, a copyable feedback template and instructions for downloading temporary notes now precede the original archive. All existing prototype URLs remain available.
+
 ### 2026-12-13 · Refresh review links
 
 Versioned the HTML links, stylesheets and script together after a reviewer still saw the burgundy design. Switching between D and E preserves the revision.
