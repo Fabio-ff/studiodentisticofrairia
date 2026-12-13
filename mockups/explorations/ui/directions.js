@@ -22,27 +22,30 @@ const care=[['clean','Cura e prevenzione','tooth'],['missing','Denti mancanti','
 const rows=a=>a.map(x=>btn(...x,'',true)).join('')
 const visit='<section id="prima" class="tint block"><div class="wrap"><div class="label">La prima visita</div><h2>Cosa succede in studio?</h2><div class="steps">'+[['Ci racconti','Partiamo dalle tue domande e da quello che ti ha portato qui.'],['Ti visitiamo','Controlliamo denti e gengive e ti spieghiamo quello che osserviamo.'],['Ne parliamo insieme','Se occorre una cura, discutiamo le alternative, i tempi e il preventivo.']].map(([t,d],i)=>'<div><b>0'+(i+1)+'</b><h3>'+t+'</h3><p>'+d+'</p></div>').join('')+'</div><div class="actions">'+cta+btn('fear','Hai paura del dentista?')+'</div></div></section>'
 const contacts='<section id="contatti" class="dark"><div class="wrap split"><div><div class="label">Contatti e indicazioni</div><h2>Via Frejus 100<br>10139 Torino</h2><a href="https://www.google.com/maps/search/?api=1&query=Via+Frejus+100+Torino" target="_blank" rel="noopener">Apri in Google Maps</a></div><div>'+cta+links+'<p>Recapiti e orari da confermare con lo studio.</p></div></div></section>'
-const variants={d:'Acqua',e:'Atlante'}
+const variants={d:'Acqua',e:'Focus'}
 let v='d',notes={d:'',e:''}
 const nav={prima:'Prima visita',cure:'Trattamenti',child:'Bambini',studio:'Lo studio',contatti:'Contatti'}
 const routes=[['prima','La prima visita','visit'],['child','Per i bambini','child'],['pain','Dolore o urgenza','pain']]
 const short=['Cosa aspettarti','Prepararsi insieme','Come contattarci']
 function render(k){
   v=k==='e'?'e':'d'
-  const atlas=v==='e'
+  const focusUI=v==='e'
   document.body.className=v
   document.title='Frairia · '+v.toUpperCase()+' · '+variants[v]
   $('switcher').innerHTML=Object.entries(variants).map(([id,t])=>'<button aria-label="'+id.toUpperCase()+' '+t+'" aria-pressed="'+(v===id)+'" data-go="'+id+'">'+id.toUpperCase()+'<span>'+t+'</span></button>').join('')
-  const head='<header class="wrap"><button data-go="top" class="brand">'+(atlas?'':'<img alt="" src="../mark.svg">')+'<span>Frairia<small>STUDIO DENTISTICO</small></span></button><nav id="nav" aria-label="Principale">'+Object.keys(nav).map(x=>btn(x,nav[x])).join('')+'</nav>'+btn('request','Richiedi un appuntamento','','btn')+'<button id="menu" aria-controls="nav" data-go="menu" aria-expanded="false">Menu '+icon('menu')+'</button></header>'
+  const head='<header class="wrap"><button data-go="top" class="brand">'+(focusUI?'<span class="symbol" aria-hidden="true">'+icon('tooth')+'</span>':'<img alt="" src="../mark.svg">')+'<span>Frairia<small>STUDIO DENTISTICO</small></span></button><nav id="nav" aria-label="Principale">'+Object.keys(nav).map(x=>btn(x,nav[x])).join('')+'</nav>'+btn('request','Richiedi un appuntamento','','btn')+'<button id="menu" aria-controls="nav" data-go="menu" aria-expanded="false">Menu '+icon('menu')+'</button></header>'
   const photo='<img alt="Il team dello Studio Dentistico Frairia" src="../assets/team.jpg">'
-  const title=atlas?'La prima visita,<br><em>passo per passo.</em>':'Il tuo dentista<br><em>in via Frejus.</em>'
+  const title=focusUI?'La prima visita.<br><em>Le tue domande.</em>':'Il tuo dentista<br><em>in via Frejus.</em>'
   const intro='<div class="intro">'+btn('contatti','Via Frejus 100 · Torino','pin','label')+'<h1>'+title+'</h1><p class="lead">Partiamo dalle tue domande. Ti spieghiamo cosa succede durante la visita e come decidiamo insieme le cure.</p>'+cta+'<p class="hint">Ti richiamiamo per concordare giorno e ora.</p>'+links+'</div>'
-  const picture='<div class="picture"><div class="frame">'+photo+'</div>'+(atlas?'<div class="caption"><span>Il team dello studio</span><span>Torino</span></div>':btn('studio','Conosci il team','','tag',true))+'</div>'
-  const hero='<section class="hero"><div class="wrap split">'+intro+picture+'</div></section>'
-  const quick='<div class="quick wrap">'+routes.map(([id,t,i],n)=>btn(id,(atlas?'<small>0'+(n+1)+'</small>':icon(i))+'<span>'+t+'<small>'+short[n]+'</small></span>','','',true)).join('')+'</div>'
+  const picture='<div class="picture"><div class="frame">'+photo+'</div>'+btn('studio','Conosci il team','','tag',true)+'</div>'
+  const hero='<section class="hero"><div class="wrap split">'+intro+(focusUI?'':picture)+'</div></section>'
+  const gallery=focusUI?'<div class="wrap gallery">'+
+    btn('studio',photo+'<span>Chi ti riceve'+icon('arrow')+'</span>')+
+    btn('imaging','<img src="../assets/imaging.jpg" alt="Apparecchio in studio"><span>Panoramica digitale'+icon('arrow')+'</span>')+'</div>':''
+  const quick='<div class="quick wrap">'+routes.map(([id,t,i],n)=>btn(id,icon(i)+'<span>'+t+'<small>'+short[n]+'</small></span>','','',true)).join('')+'</div>'
   const directory='<section class="block wrap" id="cure"><div class="label">Trattamenti</div><h2>Di cosa hai bisogno?</h2><div class="tabs">'+btn('needs','Per esigenza')+btn('care','Per trattamento')+'</div><div class="list" id="choices">'+rows(needs)+'</div></section>'
   const team='<section class="wrap split" id="studio"><div><div class="label">Lo studio</div><h2>Alice e Fabrizio Frairia</h2><p>In via Frejus ti ricevono Alice e Fabrizio Frairia. In studio è presente un apparecchio per le radiografie panoramiche digitali.</p>'+btn('imaging','Vedi la strumentazione','','',true)+'</div>'+portraits+'</section>'
-  $('site').innerHTML=head+'<main>'+hero+quick+directory+visit+team+contacts+'</main><footer class="wrap">Studio Dentistico Frairia · Bozza '+v.toUpperCase()+' · Testi e trattamenti da validare. Nessun invio attivo.</footer><div class="mobile">'+btn('call','Chiama','call')+btn('chat','WhatsApp','chat')+btn('request','Appuntamento','','btn')+'</div>'
+  $('site').innerHTML=head+'<main>'+hero+quick+gallery+directory+visit+team+contacts+'</main><footer class="wrap">Studio Dentistico Frairia · Bozza '+v.toUpperCase()+' · Testi e trattamenti da validare. Nessun invio attivo.</footer><div class="mobile">'+btn('call','Chiama','call')+btn('chat','WhatsApp','chat')+btn('request','Appuntamento','','btn')+'</div>'
   document.querySelectorAll('.tabs button').forEach(t=>t.setAttribute('aria-pressed',t.dataset.go==='needs'))
   window.scrollTo(0,0)
 }
@@ -74,7 +77,7 @@ if(g==='menu'){el.setAttribute('aria-expanded',$('nav').classList.toggle('open')
 $('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)
 if(variants[g]){if(modal.open)modal.close();try{history.replaceState(null,'','?v='+g)}catch{}render(g);return}
 if(g==='review'){
-show('Confronta le proposte','<p>D conserva i colori di A e spiega la visita passo per passo. E usa una fotografia in bianco e nero e un indice numerato. Entrambe mantengono lo stesso menu.</p><p>Prova a cercare un dentista per un bambino, chiedere un appuntamento e trovare lo studio. In quale versione è più facile?</p><label>Note per '+v.toUpperCase()+' · '+variants[v]+'<textarea id="notes" placeholder="Terrei… Cambierei…"></textarea></label><small>Note temporanee, perse alla chiusura o ricarica. Nessun invio.</small><div class="actions">'+btn('download','Scarica tutte le note','','btn')+btn('dismiss','Chiudi')+'</div>');$('notes').value=notes[v];$('notes').oninput=e=>notes[v]=e.target.value;return}
+show('Confronta le proposte','<p>D conserva i colori di A e spiega la visita passo per passo. E mette in primo piano i percorsi rapidi, seguiti dalle foto a colori del team e della strumentazione. Entrambe mantengono lo stesso menu.</p><p>Prova a cercare un dentista per un bambino, chiedere un appuntamento e trovare lo studio. In quale versione è più facile?</p><label>Note per '+v.toUpperCase()+' · '+variants[v]+'<textarea id="notes" placeholder="Terrei… Cambierei…"></textarea></label><small>Note temporanee, perse alla chiusura o ricarica. Nessun invio.</small><div class="actions">'+btn('download','Scarica tutte le note','','btn')+btn('dismiss','Chiudi')+'</div>');$('notes').value=notes[v];$('notes').oninput=e=>notes[v]=e.target.value;return}
 if(g==='download'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([Object.keys(notes).map(k=>k.toUpperCase()+' · '+variants[k]+'\n'+notes[k]).join('\n\n')],{type:'text/plain'}));a.download='Frairia-DE.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return}
 if(g==='dismiss'){modal.close();return}
 if(g==='top'){window.scrollTo(0,0);return}

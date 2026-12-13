@@ -42,47 +42,43 @@ html{scroll-padding-bottom:85px}
 .d .steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:100%;background:var(--blue);color:white}
 .d .steps div{border-top:2px solid #86c9c7}
 .d #studio img{border-radius:50%}
-/* Atlante */
-.e{--paper:#fbf6eb;--ink:#421926;--blue:#79213b;--line:#cbb6ae;--ice:#f2e6d5;background:var(--paper);color:var(--ink)}
-.e p{color:#604449}
-.e .brand{font: bold 37px/.95 Georgia,serif;letter-spacing:-.06em}
-.e .brand small{font:700 10px/1.3 Manrope,sans-serif;letter-spacing:.14em}
-.e h1,.e h2,.e h3,.e .quick span{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em}
-.e h1{font-size:clamp(46px,5.55vw,79px);line-height:1.01}
-.e h2{font-size:clamp(40px,4.7vw,72px)}
-.e .hero{background:#54182a;color:var(--paper)}
-.e .hero .split{grid-template-columns:51% 45%;gap:4%;padding:5vw 0}
-.e .hero em{font-style:italic;color:#ffd69d}
-.e .hero p,.e .hero .links,.e .hero .label,.e .hero .links button:hover,.e .dark p{color:var(--paper)}
-.e .hero .label{font-size:12px;letter-spacing:.15em}
-.e .hero .label svg{display:none}
-.e .hero .label:before{content:"";width:38px;height:1px;background:#ffd69d}
-.e .frame,.e .portraits div{background:#f6e5ca}
-.e .frame img,.e .portraits img{filter:grayscale(1) contrast(1.07);mix-blend-mode:multiply}
-.e .caption{display:flex;justify-content:space-between;font-size:12px;margin-top:12px;letter-spacing:.08em;text-transform:uppercase}
-.e .btn,.e dialog,.e input,.e select,.e textarea,.e .portraits img{border-radius:0}
-.e .btn:hover{background:var(--ink)}
-.e .hero .btn,.e .dark .btn{background:#ffda92;color:var(--ink)}
-.e .hero .btn:hover,.e .dark .btn:hover{background:white}
-.e .quick{border-bottom:1px solid var(--ink)}
-.e .quick button{align-items:flex-start}
-.e .quick button>small{font:italic 20px Georgia,serif;color:var(--blue)}
-.e .quick span{font-size:clamp(22px,2.1vw,30px);line-height:1.1}
-.e .quick span small{font:14px/1.5 Manrope,sans-serif;letter-spacing:0;margin-top:8px}
-.e .quick button svg{transform:rotate(-45deg)}
+/* Focus — keep photography in its original colours. */
+.e{--ink:#0b2148;--blue:#1249cf;--ice:#eff5ff;--line:#cbd9ee;color:var(--ink)}
+.e p{color:#405372}
+.e .bar,.e .quick{background:var(--ink)}
+.e .bar button[aria-pressed=true]{color:white;background:var(--blue)}
+.e .symbol{display:grid;place-items:center;background:var(--blue);color:white;width:44px;height:44px;border-radius:12px}
+.e .symbol svg{width:30px;height:30px}
+.e .brand{letter-spacing:-.05em}
+.e header{border-bottom:1px solid var(--line)}
+.e .btn{border-radius:8px}
+.e .btn:hover{background:#09349e}
+.e .hero{background:white;text-align:center}
+.e .hero .split{display:block;padding:clamp(32px,3.8vw,60px) 0}
+.e .intro{margin:auto}
+.e .hero .label{margin:-10px auto 8px;letter-spacing:.04em;text-transform:none;font-size:15px}
+.e h1{font-size:clamp(54px,6.1vw,90px);line-height:1.04;letter-spacing:-.063em}
+.e .lead{margin:20px auto 23px;max-width:54ch;text-wrap:balance}
+.e .hint{margin:10px auto 0}
+.e .hero .links{justify-content:center;margin-top:8px}
+.e .quick{border-radius:14px;color:white;padding:22px 0}
+.e .quick button{padding:8px 7%;border-color:#445c83}
+.e .quick button span small{color:#d8e6ff}
+.e .quick svg:first-child{color:#86e7fc;width:28px;height:28px}
+.e .quick button:hover,.e .dark .btn:hover{color:white}
+.e .gallery{display:grid;grid-template-columns:1.7fr 1fr;gap:18px;margin-top:18px}
+.e .gallery button{display:flex;flex-direction:column;align-items:stretch;justify-content:start;gap:0;overflow:hidden;border-radius:14px;background:var(--ice);font-size:18px}
+.e .gallery img{width:100%;height:clamp(280px,34vw,480px);object-fit:cover;object-position:50% 28%}
+.e .gallery button:last-child img{object-position:center}
+.e .gallery span{display:flex;align-items:center;justify-content:space-between;padding:18px 22px}
+.e .gallery svg{color:var(--blue)}
 .e .list{grid-template-columns:1fr}
-.e .list button{font-size:20px;padding:16px 0}
 .e .list button:hover{background:var(--ice)}
-.e .list svg:first-child{display:none}
-.e .steps b{font:italic 44px/1 Georgia,serif}
-.e .steps div{border-color:var(--ink)}
-.e h3{font-size:30px}
-.e .portraits b{display:block;padding:0 12px 12px}
-.e .portraits{align-items:flex-start}
-.e .bar,.e .mobile .btn{background:var(--ink)}
-.e .bar button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
-.e .bar button:hover{background:#ffe5ba;color:var(--ink)}
-.e .hero :focus-visible,.dark :focus-visible,.bar :focus-visible{outline-color:#ffcf74}
+.e .steps div{border-top:2px solid var(--blue)}
+.e .steps b{font-size:32px;line-height:1}
+.e .portraits img{border-radius:12px}
+.e .dark p{color:#deecff}
+.e .quick button:focus-visible,.e .dark :focus-visible{outline-color:#80e7ff}
 @media(min-width:1061px){
   .e #cure{display:grid;grid-template-columns:42% 52%;column-gap:6%;align-content:start;align-items:start;grid-template-rows:auto auto 1fr}
   .e #cure .list{grid-column:2;grid-row:1/4;margin:0}
@@ -92,8 +88,10 @@ html{scroll-padding-bottom:85px}
   .quick button{gap:8px;padding:6px 4%}
   .d .quick button>svg:first-child{width:34px;height:34px;padding:6px}
   .quick button span small{font-size:12px}
-  .hero h1,.e .hero h1{font-size:4.9vw}
-  .e .quick button>small{font-size:16px}
+  .hero h1{font-size:4.9vw}
+  .e .quick button{padding:6px 5%}
+  .e .quick svg:first-child{width:22px}
+  .e .gallery img{height:28vw}
 }
 @media(max-width:760px){
   .bar a{font-size:12px}
@@ -110,10 +108,17 @@ html{scroll-padding-bottom:85px}
   .quick{padding:4px 0 10px}
   .quick button,.e .quick button{padding:14px 0;align-items:center}
   .d .quick button>svg:first-child{width:44px;height:44px;padding:10px}
-  .e .hero h1{font-size:clamp(37px,11.8vw,64px)}
-  .e .quick span{font-size:25px}
-  .e .quick span small{margin-top:3px}
-  .e .caption{font-size:10px}
+  .e .hero h1{font-size:clamp(32px,10.4vw,58px)}
+  .e .hero .label{font-size:13px;margin-bottom:4px}
+  .e .lead{margin:14px auto 18px;font-size:16px}
+  .e .hint{font-size:13px}
+  .e .quick{padding:2px 18px}
+  .e .quick button{padding:12px 0}
+  .e .quick button span small{font-size:13px;margin-top:0}
+  .e .gallery{grid-template-columns:1fr;gap:14px;margin-top:14px}
+  .e .gallery img{height:auto}
+  .e .gallery button:last-child img{height:clamp(210px,64vw,340px)}
+  .e .gallery span{padding:14px 16px;font-size:16px}
   .e .list button{font-size:17px}
   .e .steps b{font-size:30px}
   .steps b{float:none;margin-bottom:12px}
