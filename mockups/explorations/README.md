@@ -10,6 +10,16 @@
 
 ## Change log
 
+### 2026-12-13 · Visual directions on navigation A
+
+Fabio prefers the navigation of A. The conversion potential of B and C remains a hypothesis. Both directions keep the menu and section order of A, add the needs/treatment switch from B, and reuse the original photos. The callback remains a simulation.
+
+- [D · Acqua](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/?v=d) keeps Manrope, teal and the existing mark. Inspired by optical retail visit guides, each shortcut previews the next step. A team link on the photo shortens the route to the clinicians.
+- [E · Atlante](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/?v=e) borrows the headline, photo caption and monochrome treatment of an editorial spread. Numbered entries borrow from museum wayfinding. The wordmark, palette and serif type are exploratory.
+- [Mobile comparison](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/mobile.html) puts A, D and E side by side. Review first clicks for a first appointment, a child and directions. Compare callback expectations before submitting. Notes are local to each frame and temporary.
+
+The UI experiment lives in ui/. The original prototypes and design system remain unchanged.
+
 ### 2026-12-12 · Initial comparison
 
 - Added three interactive variants in index.html and a side-by-side comparison in mobile.html. Each frame has independent temporary notes.
@@ -19,6 +29,6 @@
 
 ## Review status
 
-All three proposals are open for review. The appointment flow is a simulation. Copy and treatment labels await clinical review. The validated site map is unchanged.
+All five proposals are open for review. The appointment flow is a simulation. Copy and treatment labels await clinical review. The validated site map is unchanged.
 
 [Folder history](https://github.com/Fabio-ff/studiodentisticofrairia/commits/main/mockups/explorations/) tracks subsequent revisions.
