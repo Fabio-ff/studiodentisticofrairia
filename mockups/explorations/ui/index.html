@@ -2,8 +2,26 @@
 <link rel="stylesheet" href="base.css?rev=logo1">
 <link rel="stylesheet" href="directions.css?rev=logo1">
 <link rel="stylesheet" href="../logo.css?rev=logo1">
+<style>
+.e .brand .original-mark{filter:url(#focus-cobalt)}
+.e .logo-choice{color:var(--ink);background:#f6f9ff;border-color:var(--line)}
+.e .logo-choice label:has(:checked){background:#dee9ff}
+.e .logo-choice input[type=radio]{accent-color:var(--blue)}
+.e .logo-choice label:focus-within{outline-color:var(--blue)}
+</style>
 <body>
-<div class="bar"><a href="../../?rev=logo1">← Bozze</a><div class="actions" id="switcher"></div><button data-go="review">Confronta</button></div>
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;pointer-events:none">
+  <defs>
+    <!-- Shift the emblem's aqua pigment to cobalt while preserving neutral pixels. -->
+    <filter id="focus-cobalt" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="1.50 -0.50 0 0 0
+                                         0.90  0.10 0 0 0
+                                        -0.326 0.326 1 0 0
+                                         0     0     0 1 0"/>
+    </filter>
+  </defs>
+</svg>
+<div class="bar"><a href="../../?rev=cobalt1">← Bozze</a><div class="actions" id="switcher"></div><button data-go="review">Confronta</button></div>
 <div class="logo-choice" role="radiogroup" aria-label="Logo dello studio">
   <strong>Logo</strong>
   <label><input type="radio" name="logo" value="original" autocomplete="off" checked>Attuale</label>

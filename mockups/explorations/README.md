@@ -10,6 +10,10 @@
 
 ## Change log
 
+### 2026-12-13 · Cobalt emblem in Focus
+
+[Focus](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/index.html?v=e&rev=cobalt1) now maps the original emblem’s aqua tones to the cobalt palette at display time. The shared source, photos and other proposals remain unchanged.
+
 ### 2026-12-13 · Original practice logo
 
 The review index and proposals A–E use the practice’s two-tooth symbol by default. studio.webp contains only the original circular emblem area from the supplied post. The existing text lockup remains live text. The logo radio group switches between the original and each proposal’s previous mark without reloading or clearing notes. Each comparison frame is independent. Historical drafts remain unchanged.
