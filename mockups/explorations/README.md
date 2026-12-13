@@ -10,9 +10,13 @@
 
 ## Change log
 
+### 2026-12-13 · Refresh review links
+
+Versioned the HTML links, stylesheets and script together after a reviewer still saw the burgundy design. Switching between D and E preserves the revision.
+
 ### 2026-12-13 · E revision 2, Focus
 
-Fabio found the vintage styling at odds with ongoing professional development. [Focus](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/?v=e) replaces Atlante at the same URL. It uses Manrope, cobalt blue, a centered introduction and a compact action bar before the photographs. Original colour images link to the clinicians and panoramic imaging equipment. No training or technology claims were added. A through D retain their designs.
+Fabio found the vintage styling at odds with ongoing professional development. [Focus](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/index.html?v=e&rev=focus2) replaces Atlante at the same URL. It uses Manrope, cobalt blue, a centered introduction and a compact action bar before the photographs. Original colour images link to the clinicians and panoramic imaging equipment. No training or technology claims were added. A through D retain their designs.
 
 ### 2026-12-13 · Visual directions on navigation A
 
@@ -20,7 +24,7 @@ Fabio prefers the navigation of A. The conversion potential of B and C remains a
 
 - [D · Acqua](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/?v=d) keeps Manrope, teal and the existing mark. Inspired by optical retail visit guides, each shortcut previews the next step. A team link on the photo shortens the route to the clinicians.
 - [E · Atlante](https://github.com/Fabio-ff/studiodentisticofrairia/tree/719b757d8f1002da374dd261cd9fe8064571eb39/mockups/explorations/ui) borrows the headline, photo caption and monochrome treatment of an editorial spread. Numbered entries borrow from museum wayfinding. The wordmark, palette and serif type are exploratory.
-- [Mobile comparison](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/mobile.html) puts A, D and E side by side. Review first clicks for a first appointment, a child and directions. Compare callback expectations before submitting. Notes are local to each frame and temporary.
+- [Mobile comparison](https://fabio-ff.github.io/studiodentisticofrairia/explorations/ui/mobile.html?rev=focus2) puts A, D and E side by side. Review first clicks for a first appointment, a child and directions. Compare callback expectations before submitting. Notes are local to each frame and temporary.
 
 The UI experiment lives in ui/. The original prototypes and design system remain unchanged.
 

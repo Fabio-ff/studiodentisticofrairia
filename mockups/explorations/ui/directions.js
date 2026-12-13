@@ -75,7 +75,7 @@ const el=e.target.closest('[data-go]');if(!el)return
 let g=el.dataset.go
 if(g==='menu'){el.setAttribute('aria-expanded',$('nav').classList.toggle('open'));return}
 $('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)
-if(variants[g]){if(modal.open)modal.close();try{history.replaceState(null,'','?v='+g)}catch{}render(g);return}
+if(variants[g]){if(modal.open)modal.close();try{const url=new URL(location.href);url.searchParams.set('v',g);history.replaceState(null,'',url)}catch{}render(g);return}
 if(g==='review'){
 show('Confronta le proposte','<p>D conserva i colori di A e spiega la visita passo per passo. E mette in primo piano i percorsi rapidi, seguiti dalle foto a colori del team e della strumentazione. Entrambe mantengono lo stesso menu.</p><p>Prova a cercare un dentista per un bambino, chiedere un appuntamento e trovare lo studio. In quale versione è più facile?</p><label>Note per '+v.toUpperCase()+' · '+variants[v]+'<textarea id="notes" placeholder="Terrei… Cambierei…"></textarea></label><small>Note temporanee, perse alla chiusura o ricarica. Nessun invio.</small><div class="actions">'+btn('download','Scarica tutte le note','','btn')+btn('dismiss','Chiudi')+'</div>');$('notes').value=notes[v];$('notes').oninput=e=>notes[v]=e.target.value;return}
 if(g==='download'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([Object.keys(notes).map(k=>k.toUpperCase()+' · '+variants[k]+'\n'+notes[k]).join('\n\n')],{type:'text/plain'}));a.download='Frairia-DE.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return}
