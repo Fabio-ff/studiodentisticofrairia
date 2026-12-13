@@ -13,7 +13,7 @@ body{margin:0;color:#16323c;background:#fff;font:1.04rem/1.6 Manrope,system-ui,s
 main{width:min(92%,58rem);margin:auto;padding:32px 0 64px}
 header,nav,.option,.copy{display:flex;align-items:center;gap:14px}
 header{border-bottom:1px solid #cfe0e5;padding-bottom:20px;font-weight:bold}
-header img{width:42px}
+header img{width:62px;border-radius:50%}
 h1,h2,h3{line-height:1.18;letter-spacing:-.035em;margin:0}
 h1{font-size:clamp(2rem,5vw,3.2rem);margin-top:32px}
 h2{font-size:1.55rem;margin:32px 0 10px}
@@ -51,33 +51,34 @@ button{background:#12677b;color:white;border:0;border-radius:9px;min-height:48px
 </head>
 <body>
 <main>
-<header><img src="explorations/mark.svg" alt="">Studio Dentistico Frairia</header>
+<header><img src="explorations/studio.webp" alt="">Studio Dentistico Frairia</header>
 <h1>Bozze del nuovo sito</h1>
 <p>Quale pagina ti aiuta a capire cosa fare? Quale rappresenta meglio lo studio? Puoi scegliere la navigazione di una proposta e la grafica di un’altra.</p>
 <nav aria-label="In questa pagina"><a href="#proposte">Apri le bozze</a><a href="#feedback">Come dare un feedback</a></nav>
 <section class="guide">
 <h2>Come fare la prova</h2>
 <p>Inizia dal telefono. In ogni bozza prova a <strong>richiedere una prima visita</strong>, a cercare informazioni <strong>per un bambino</strong> e a trovare <strong>come arrivare</strong>. Annota dove tocchi per prima cosa e dove hai dubbi.</p>
+<p>Ogni bozza si apre con il <strong>logo attuale</strong> con i due dentini. Sotto la barra in alto, scegli <strong>Nuovo</strong> per provare l’alternativa e <strong>Attuale</strong> per tornare all’originale.</p>
 <p>Le richieste sono simulate. Usa solo dati di esempio. Testi, foto e informazioni sullo studio sono ancora da confermare.</p>
 </section>
 <section id="proposte">
 <h2>1. Confronta la navigazione</h2>
 <p>Apri A e usa le lettere nella barra in alto per passare a B e C. Osserva come cambia il punto di partenza. Prima di tornare qui, salva le eventuali note con <strong>Confronta → Scarica tutte le note</strong>.</p>
 <div class="options">
-<a class="option" href="explorations/?v=a"><b>A</b><span>Prima visita<small>Si parte dal primo appuntamento. Capisci cosa succede dopo la richiesta?</small></span></a>
-<a class="option" href="explorations/?v=b"><b>B</b><span>Esigenze<small>Si parte dal motivo della visita. Trovi ciò che cerchi senza conoscere il nome della cura?</small></span></a>
-<a class="option" href="explorations/?v=c"><b>C</b><span>Persone<small>Si parte da Alice e Fabrizio. Conoscere subito i dentisti ti aiuta a decidere se contattarli?</small></span></a>
+<a class="option" href="explorations/index.html?v=a&amp;rev=logo1"><b>A</b><span>Prima visita<small>Si parte dal primo appuntamento. Capisci cosa succede dopo la richiesta?</small></span></a>
+<a class="option" href="explorations/index.html?v=b&amp;rev=logo1"><b>B</b><span>Esigenze<small>Si parte dal motivo della visita. Trovi ciò che cerchi senza conoscere il nome della cura?</small></span></a>
+<a class="option" href="explorations/index.html?v=c&amp;rev=logo1"><b>C</b><span>Persone<small>Si parte da Alice e Fabrizio. Conoscere subito i dentisti ti aiuta a decidere se contattarli?</small></span></a>
 </div>
-<a class="compare" href="explorations/mobile.html">Affianca A, B e C da computer →</a>
+<a class="compare" href="explorations/mobile.html?rev=logo1">Affianca A, B e C da computer →</a>
 </section>
 <section>
 <h2>2. Confronta la grafica</h2>
 <p>Prendi A come riferimento. D ed E mantengono il suo menu. Guarda la leggibilità dei testi, le fotografie e quanto è facile individuare il pulsante per l’appuntamento.</p>
 <div class="options">
-<a class="option d" href="explorations/ui/index.html?v=d&amp;rev=focus2"><b>D</b><span>Acqua<small>Toni chiari, forme morbide e foto del team. Quali elementi rendono lo studio accogliente?</small></span></a>
-<a class="option e" href="explorations/ui/index.html?v=e&amp;rev=focus2"><b>E</b><span>Focus<small>Blu cobalto, percorsi rapidi e foto a colori. Che impressione ti danno il team e la strumentazione?</small></span></a>
+<a class="option d" href="explorations/ui/index.html?v=d&amp;rev=logo1"><b>D</b><span>Acqua<small>Toni chiari, forme morbide e foto del team. Quali elementi rendono lo studio accogliente?</small></span></a>
+<a class="option e" href="explorations/ui/index.html?v=e&amp;rev=logo1"><b>E</b><span>Focus<small>Blu cobalto, percorsi rapidi e foto a colori. Che impressione ti danno il team e la strumentazione?</small></span></a>
 </div>
-<a class="compare" href="explorations/ui/mobile.html?rev=focus2">Affianca A, D ed E da computer →</a>
+<a class="compare" href="explorations/ui/mobile.html?rev=logo1">Affianca A, D ed E da computer →</a>
 </section>
 <section id="feedback">
 <h2>3. Condividi il tuo feedback</h2>
@@ -85,14 +86,16 @@ button{background:#12677b;color:white;border:0;border-radius:9px;min-height:48px
 <ul>
 <li><strong>Navigazione.</strong> Quale percorso è stato più semplice? Dove ti aspettavi di trovare un’informazione che hai faticato a raggiungere?</li>
 <li><strong>Grafica e fiducia.</strong> Quale versione comunica meglio sia l’esperienza dello studio sia l’attenzione alle tecniche attuali? Quali dettagli ti danno questa impressione?</li>
+<li><strong>Logo.</strong> Quale simbolo riconosci più facilmente sul telefono? Indica la lettera della bozza e se preferisci il logo attuale o quello nuovo.</li>
 <li><strong>Contenuti.</strong> Segnala parole poco chiare, informazioni mancanti o inesatte e foto da sostituire. Se conosci lo studio, indica cosa correggere.</li>
 </ul>
 <h3>Un esempio</h3>
 <blockquote>«Da telefono, in B ho trovato subito la visita per bambini. In D ho visto il pulsante per l’appuntamento, ma mi sono chiesta quando sarei stata richiamata. Aggiungerei questa informazione sotto il pulsante.»</blockquote>
 <h3><label for="model">Modello da copiare nel messaggio</label></h3>
-<textarea id="model" rows="7" readonly>Ho provato le bozze da …
+<textarea id="model" rows="8" readonly>Ho provato le bozze da …
 Per la navigazione sceglierei … perché …
 Per la grafica sceglierei … perché …
+Per il logo preferisco … nella bozza … perché …
 Della proposta … terrei …
 Nella proposta … cercavo … e mi sono fermato/a su …
 Correggerei o aggiungerei …</textarea>

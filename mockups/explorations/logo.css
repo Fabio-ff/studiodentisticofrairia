@@ -1,0 +1,15 @@
+.logo-choice{display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 10px;background:#f1f6f8;color:#173b48;border-bottom:1px solid #d5e3e8;font-size:14px}
+.logo-choice label{display:flex;align-items:center;gap:6px;min-height:44px;margin:0;padding:0 10px;font:inherit;cursor:pointer;border-radius:8px}
+.logo-choice input[type=radio]{width:17px;height:17px;margin:0;padding:0;accent-color:#12677b;cursor:pointer}
+.logo-choice label:has(:checked){background:#daedf1;font-weight:700}
+.logo-choice label:focus-within{outline:2px solid #12677b}
+.brand .original-mark{width:62px;height:62px;border-radius:50%;flex:none}
+.brand .new-mark{display:none}
+.logo-choice:has(#new-mark:checked) ~ #site .brand .original-mark{display:none}
+.logo-choice:has(#new-mark:checked) ~ #site .brand .new-mark{display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:760px){
+  .brand .original-mark{width:54px;height:54px}
+  .logo-choice{gap:6px;font-size:13px;padding:2px 6px}
+  .logo-choice label{padding:0 6px}
+}
+@media(max-width:360px){header.wrap{gap:6px}.brand{gap:6px}.brand small{font-size:10px}.brand .original-mark{width:48px;height:48px}}
